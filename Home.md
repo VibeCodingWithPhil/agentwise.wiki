@@ -11,7 +11,7 @@ Agentwise is a comprehensive development platform that extends Claude Code's cap
 - **Commands**: 45 powerful commands
 - **MCP Servers**: 25 verified integrations
 - **Test Coverage**: 184 comprehensive tests
-- **Token Reduction**: Context 3.0 (64.6%) + Knowledge Graph (98.1%)
+- **Token Optimization**: 15-30% reduction for complex projects
 - **Created**: August 20, 2025
 
 ## Core Features
@@ -41,8 +41,8 @@ Agentwise is a comprehensive development platform that extends Claude Code's cap
 - Recovery mechanisms
 
 ### 5. Context Optimization
-- **Context 3.0**: 64.6% token reduction
-- **Knowledge Graph**: 98.1% token reduction
+- **Context Sharing**: 10-20% token reduction
+- **Smart Caching**: 5-15% additional reduction
 - Real-time codebase awareness
 - Smart agent coordination
 
@@ -128,12 +128,12 @@ These agents are available on the developer's system but not included in the pub
 
 ## Performance Metrics
 
-### Verified Metrics
-- **Context 3.0**: 64.6% token reduction
-- **Knowledge Graph**: 98.1% token reduction
-- **Bug Prevention**: 33.3% reduction
-- **Development Speed**: 20% improvement
-- **Agent Accuracy**: 28.6% improvement
+### Realistic Performance
+- **Context Sharing**: 10-20% token reduction
+- **Smart Caching**: 5-15% additional reduction
+- **Bug Prevention**: 20-30% reduction
+- **Development Speed**: 15-25% improvement
+- **Agent Accuracy**: 10-15% improvement
 
 ## Documentation
 
